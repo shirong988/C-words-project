@@ -24,7 +24,7 @@ g++ -o wordquiz main.cpp
 執行後會看到選單：
 
 ```
-What feature do you need?(a. Enter content/b. List word table/c. Take a word quiz/c. Exit)
+What feature do you need?(a. Enter content/b. List word table/c. Take a word quiz/d. Exit)
 ```
 
 輸入對應字母執行功能：
@@ -49,7 +49,7 @@ run|跑步|v.
 
 ## 已知限制
 
-- 選單顯示的離開選項標示為 `c. Exit`，但實際離開需輸入 `a`、`b`、`c` 以外的任意字元
+
 - 單字或中文意思若包含 `|` 字元，會與欄位分隔符衝突，導致資料解析錯誤
 - `cin >> word` 無法輸入含空白的片語（例如 `make up`）
 - 尚未對非數字輸入（例如測驗題數輸入英文字母）做防呆處理
